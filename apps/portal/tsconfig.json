@@ -1,0 +1,16 @@
+{
+  "extends": "@msebhosoc/config-tsconfig/nextjs.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@ui/*": ["../../packages/ui/src/*"],
+      "@msebhosoc/lib": ["../../packages/lib/src"],
+      "@msebhosoc/lib/*": ["../../packages/lib/src/*"],
+      "@msebhosoc/types": ["../../packages/types/index.ts"],
+      "@msebhosoc/types/*": ["../../packages/types/*"]
+    }
+  },
+  // THIS IS THE FIX:
+  "include": ["app", "components", "next-env.d.ts", "next.config.mjs"],
+  "exclude": ["node_modules"]
+}

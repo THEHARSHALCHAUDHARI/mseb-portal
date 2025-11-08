@@ -1,0 +1,36 @@
+{
+  "name": "admin",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "dotenv -e ../../packages/config/env/.env.local -- next dev --turbo --port 3001",
+    "build": "dotenv -e ../../packages/config/env/.env.local next build --turbo",
+    "start": "next start",
+    "lint": "eslint . --max-warnings 0"
+  },
+  "dependencies": {
+    "@msebhosoc/lib": "workspace:*",
+    "@msebhosoc/types": "workspace:*",
+    "@msebhosoc/ui": "workspace:*",
+    "@supabase/supabase-js": "^2.45.0",
+    "client-only": "^0.0.1",
+    "lucide-react": "^0.417.0",
+    "next": "^16.0.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@msebhosoc/config-eslint": "workspace:*",
+    "@msebhosoc/config-tailwind": "workspace:*",
+    "@msebhosoc/config-tsconfig": "workspace:*",
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.1",
+    "dotenv-cli": "^7.4.2",
+    "eslint": "^9.10.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18",
+    "typescript": "5.9.2"
+  }
+}
