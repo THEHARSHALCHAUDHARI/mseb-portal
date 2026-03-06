@@ -20,7 +20,7 @@
     "client-only": "^0.0.1",
     "i18next": "^25.6.0",
     "lucide-react": "^0.548.0",
-    "next": "^16.0.0",
+    "next": "^16.1.5",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-i18next": "^16.2.1",
